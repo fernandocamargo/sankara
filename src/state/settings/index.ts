@@ -1,6 +1,6 @@
+import 'macros/state.macro';
 import update from 'immutability-helper';
 
-import '../../macros/state/index.macro';
 import getLocale from 'locale';
 
 import * as Types from './types';
